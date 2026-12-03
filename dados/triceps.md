@@ -1,0 +1,16 @@
+# Tríceps
+- Paralelas | peso corporal | avancado | 3 x 8-10
+- Paralelas com carga | peso corporal e anilha | avancado | 4 x 6-8
+- JM Press | barra | avancado | 3 x 6-8
+- Supino fechado com pausa | barra | avancado | 4 x 5-6
+- Tríceps testa no banco inclinado com barra W | barra W | avancado | 3 x 8-10
+- Tríceps testa com barra W | barra W | intermediario | 3 x 10
+- Tríceps francês com halter | halter | intermediario | 3 x 10-12
+- Tríceps na polia com barra | polia | intermediario | 3 x 12
+- Supino fechado com barra | barra | intermediario | 3 x 8-10
+- Tríceps testa com halteres | halteres | intermediario | 3 x 10-12
+- Tríceps na polia com corda | polia | iniciante | 3 x 10-12
+- Tríceps na máquina | máquina | iniciante | 3 x 10-12
+- Extensão de tríceps acima da cabeça | halter | iniciante | 3 x 12
+- Flexão com mãos apoiadas no banco | peso corporal | iniciante | 3 x 8-10
+- Extensão unilateral de tríceps na polia | polia | iniciante | 3 x 12 cada braço

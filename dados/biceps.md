@@ -1,0 +1,16 @@
+# Bíceps
+- Rosca inclinada com halteres | halteres | avancado | 3 x 8-10
+- Rosca spider com barra W | barra W | avancado | 3 x 8-10
+- Rosca unilateral na polia com braço atrás do corpo | polia | avancado | 3 x 10-12
+- Rosca direta com barra reta e pausa isométrica | barra | avancado | 3 x 6-8
+- Rosca 21 com barra W | barra W | avancado | 3 x 21
+- Rosca direta com barra | barra | intermediario | 4 x 8-10
+- Rosca Scott | máquina | intermediario | 3 x 10
+- Rosca concentrada | halter | intermediario | 3 x 10 cada braço
+- Rosca inversa com barra W | barra W | intermediario | 3 x 10-12
+- Rosca martelo na corda | polia | intermediario | 3 x 10-12
+- Rosca direta com halteres | halteres | iniciante | 3 x 10-12
+- Rosca alternada sentada | halteres | iniciante | 3 x 10 cada braço
+- Rosca na máquina | máquina | iniciante | 3 x 12
+- Rosca martelo | halteres | iniciante | 3 x 10-12
+- Rosca direta na polia baixa com barra reta | polia | iniciante | 3 x 12

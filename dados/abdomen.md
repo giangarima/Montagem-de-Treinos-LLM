@@ -1,0 +1,16 @@
+# Abdômen
+- Elevação de pernas suspenso | barra fixa | avancado | 3 x 8-10
+- Abdominal com roda (ab wheel rollout) | roda abdominal | avancado | 3 x 8-10
+- Elevação de pernas até a barra (toes-to-bar) | barra fixa | avancado | 3 x 6-8
+- L-sit nas paralelas | paralelas | avancado | 3 x 10-20 segundos
+- Abdominal na polia com carga | polia | avancado | 4 x 10-12
+- Prancha frontal | peso corporal | intermediario | 3 x 30-45 segundos
+- Elevação de joelhos na cadeira romana | peso corporal | intermediario | 3 x 10-12
+- Abdominal na polia | polia | intermediario | 3 x 12
+- Abdominal infra no banco inclinado | banco inclinado | intermediario | 3 x 12
+- Prancha lateral | peso corporal | intermediario | 3 x 30-40 segundos cada lado
+- Abdominal curto no solo | peso corporal | iniciante | 3 x 12
+- Prancha com joelhos apoiados | peso corporal | iniciante | 3 x 20-30 segundos
+- Dead bug | peso corporal | iniciante | 3 x 8 cada lado
+- Abdominal na máquina | máquina | iniciante | 3 x 12
+- Extensão alternada de braço e perna (bird dog) | peso corporal | iniciante | 3 x 10 cada lado

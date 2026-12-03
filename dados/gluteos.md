@@ -1,0 +1,16 @@
+# Glúteos
+- Agachamento búlgaro com halteres | halteres | avancado | 3 x 8 cada lado
+- Hip thrust unilateral com halter | halter | avancado | 3 x 8-10 cada lado
+- Subida no banco alto com halteres | halteres e banco | avancado | 3 x 8 cada lado
+- Agachamento sumô com barra | barra | avancado | 4 x 8-10
+- Extensão de quadril no banco 45 graus com carga | banco 45 graus | avancado | 3 x 10-12
+- Elevação pélvica com barra | barra | intermediario | 4 x 8-10
+- Afundo com halteres | halteres | intermediario | 3 x 10 cada lado
+- Stiff com halteres | halteres | intermediario | 3 x 10
+- Passada reversa com halteres | halteres | intermediario | 3 x 10 cada lado
+- Extensão de quadril na polia (pull-through) | polia | intermediario | 3 x 12
+- Ponte de glúteos no solo | peso corporal | iniciante | 3 x 12
+- Elevação pélvica na máquina | máquina | iniciante | 3 x 10-12
+- Abdução de quadril na máquina | máquina | iniciante | 3 x 12-15
+- Coice de glúteo na polia | polia | iniciante | 3 x 12 cada lado
+- Ponte de glúteos com plantas dos pés unidas (frog pump) | peso corporal | iniciante | 3 x 15

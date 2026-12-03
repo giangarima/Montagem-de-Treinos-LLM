@@ -1,0 +1,16 @@
+# Peito
+- Supino inclinado com barra | barra | avancado | 4 x 6-8
+- Supino reto com barra com pausa no peito | barra | avancado | 4 x 4-6
+- Mergulho nas paralelas com inclinação do tronco | paralelas | avancado | 3 x 6-8
+- Flexão de braços com carga | peso corporal e anilha | avancado | 3 x 8-10
+- Supino declinado com barra | barra | avancado | 4 x 6-8
+- Supino reto com barra | barra | intermediario | 4 x 8-10
+- Supino inclinado com halteres | halteres | intermediario | 3 x 10
+- Crossover na polia | polia | intermediario | 3 x 12
+- Flexão de braços tradicional | peso corporal | intermediario | 3 x 10-15
+- Supino declinado com halteres | halteres | intermediario | 3 x 8-10
+- Supino reto com halteres | halteres | iniciante | 3 x 10-12
+- Supino máquina | máquina | iniciante | 3 x 10-12
+- Crucifixo máquina | máquina | iniciante | 3 x 12
+- Flexão inclinada | peso corporal | iniciante | 3 x 8-12
+- Supino inclinado na máquina | máquina | iniciante | 3 x 10-12

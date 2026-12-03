@@ -1,0 +1,16 @@
+# Costas
+- Barra fixa | peso corporal | avancado | 4 x 6-8
+- Barra fixa com carga | peso corporal e anilha | avancado | 4 x 4-6
+- Remada Pendlay | barra | avancado | 4 x 6-8
+- Remada cavalinho livre | barra T | avancado | 4 x 8-10
+- Levantamento terra convencional | barra | avancado | 3 x 5-6
+- Remada curvada com barra | barra | intermediario | 4 x 8-10
+- Remada baixa com triângulo | polia | intermediario | 3 x 10
+- Puxada com pegada neutra | polia | intermediario | 3 x 10-12
+- Puxada supinada na polia | polia | intermediario | 3 x 10-12
+- Remada articulada com apoio no peito | máquina | intermediario | 3 x 8-10
+- Puxada frontal na polia | polia | iniciante | 3 x 10-12
+- Remada sentada na máquina | máquina | iniciante | 3 x 10-12
+- Remada com halter apoiado | halter | iniciante | 3 x 10 cada lado
+- Pullover na polia | polia | iniciante | 3 x 12
+- Extensão lombar no banco romano | banco romano | iniciante | 3 x 10-12

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal virtual · treino por grupo muscular</title>
+<style>
+  :root { --verde: #176b53; --escuro: #17231f; --fundo: #f3f6f3; --borda: #d7e1da; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: var(--fundo); color: var(--escuro); }
+  header { background: var(--verde); color: #fff; padding: 22px 24px; }
+  header h1 { max-width: 820px; margin: 0 auto; font-size: clamp(20px, 4vw, 28px); }
+  main { max-width: 820px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+  .atalhos { display: flex; flex-wrap: wrap; gap: 8px; }
+  .atalho { border: 1px solid var(--verde); border-radius: 999px; padding: 8px 13px; background: #fff; color: var(--verde); cursor: pointer; font: inherit; }
+  #conversa { display: flex; flex-direction: column; gap: 12px; min-height: 300px; }
+  .msg { padding: 14px 16px; border-radius: 14px; max-width: 88%; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .eu { align-self: flex-end; background: #d9eee5; }
+  .ia { align-self: flex-start; background: #fff; box-shadow: 0 2px 8px #17231f12; }
+  form { display: flex; gap: 8px; }
+  textarea { flex: 1; min-width: 0; padding: 12px; font: inherit; border: 1px solid var(--borda); border-radius: 10px; resize: vertical; }
+  button.enviar { padding: 0 20px; font: inherit; font-weight: 700; border: 0; border-radius: 10px; background: var(--verde); color: #fff; cursor: pointer; }
+  button:disabled { opacity: .5; }
+  .aviso { margin: 0; padding: 12px; background: #fff7dd; border-radius: 8px; font-size: 13px; }
+  @media (max-width: 540px) {
+    main { padding: 16px; }
+    .msg { max-width: 96%; }
+    form { align-items: stretch; }
+    button.enviar { padding: 0 14px; }
+  }
+</style>
+</head>
+<body>
+<header><h1>Personal virtual: treino por grupo muscular</h1></header>
+<main>
+  <div class="atalhos" aria-label="Sugestões rápidas">
+    <button class="atalho" type="button" data-texto="Quero um treino de peito">Treino de peito</button>
+    <button class="atalho" type="button" data-texto="Treino de costas e bíceps">Costas e bíceps</button>
+    <button class="atalho" type="button" data-texto="Treino de pernas e glúteos">Pernas e glúteos</button>
+  </div>
+  <div id="conversa" aria-live="polite">
+    <div class="msg ia">Olá! Peça um treino por grupo muscular. Grupos: peito, costas, ombros, bíceps, tríceps, pernas, glúteos e abdômen. Informe seu nível: iniciante, intermediário ou avançado.</div>
+  </div>
+  <form id="form">
+    <textarea id="texto" rows="2" maxlength="1000" placeholder="Ex.: treino de costas e bíceps para iniciante" required></textarea>
+    <button class="enviar" id="enviar">Enviar</button>
+  </form>
+  <p class="aviso">Sugestões gerais, não substituem um educador físico. Não digite dados pessoais ou de saúde.</p>
+</main>
+<script>
+  const sessao = crypto.randomUUID();
+  const conversa = document.getElementById("conversa");
+  const form = document.getElementById("form");
+  const campo = document.getElementById("texto");
+  const botao = document.getElementById("enviar");
+  const atalhos = [...document.querySelectorAll(".atalho")];
+
+  function adicionar(classe, texto) {
+    const div = document.createElement("div");
+    div.className = "msg " + classe;
+    div.textContent = texto;
+    conversa.appendChild(div);
+    div.scrollIntoView({ behavior: "smooth" });
+    return div;
+  }
+
+  function adicionarResposta(mensagem, dados) {
+    mensagem.textContent = "";
+    const corpo = document.createElement("div");
+    corpo.textContent = dados.resposta;
+    mensagem.append(corpo);
+  }
+
+  async function enviar(texto) {
+    const pedido = texto.trim();
+    if (!pedido || botao.disabled) return;
+    adicionar("eu", pedido);
+    campo.value = "";
+    botao.disabled = true;
+    atalhos.forEach((atalho) => { atalho.disabled = true; });
+    const aguardando = adicionar("ia", "Pensando... a montagem do treino pode levar alguns segundos.");
+
+    try {
+      const resposta = await fetch("/api/chamado", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ sessao, texto: pedido }),
+        signal: AbortSignal.timeout(150000),
+      });
+      const dados = await resposta.json();
+      if (!resposta.ok) {
+        aguardando.textContent = resposta.status === 502
+          ? "Não consegui concluir agora. Tente novamente em instantes."
+          : (dados.erro ?? "Não foi possível enviar o pedido.");
+        return;
+      }
+      adicionarResposta(aguardando, dados);
+    } catch (erro) {
+      aguardando.textContent = erro.name === "TimeoutError" || erro.name === "AbortError"
+        ? "O pedido demorou mais que o esperado. Tente novamente."
+        : "Não consegui conectar ao servidor. Verifique se a aplicação está rodando e tente novamente.";
+    } finally {
+      botao.disabled = false;
+      atalhos.forEach((atalho) => { atalho.disabled = false; });
+      campo.focus();
+    }
+  }
+
+  form.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    enviar(campo.value);
+  });
+  atalhos.forEach((atalho) => {
+    atalho.addEventListener("click", () => enviar(atalho.dataset.texto));
+  });
+  campo.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter" && !evento.shiftKey) {
+      evento.preventDefault();
+      form.requestSubmit();
+    }
+  });
+</script>
+</body>
+</html>

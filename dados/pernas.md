@@ -1,0 +1,16 @@
+# Pernas
+- Agachamento frontal | barra | avancado | 4 x 6-8
+- Agachamento livre com pausa | barra | avancado | 4 x 5-6
+- Levantamento terra convencional | barra | avancado | 3 x 5-6
+- Levantamento terra romeno com barra | barra | avancado | 4 x 6-8
+- Avanço caminhando com barra | barra | avancado | 3 x 8 cada lado
+- Agachamento goblet | halter | intermediario | 3 x 10
+- Agachamento livre | barra | intermediario | 4 x 8-10
+- Levantamento terra romeno com halteres | halteres | intermediario | 3 x 10
+- Afundo no smith | máquina smith | intermediario | 3 x 10 cada lado
+- Cadeira flexora unilateral | máquina | intermediario | 3 x 10 cada lado
+- Leg press | máquina | iniciante | 3 x 10-12
+- Cadeira extensora | máquina | iniciante | 3 x 12
+- Mesa flexora | máquina | iniciante | 3 x 12
+- Agachamento com peso corporal | peso corporal | iniciante | 3 x 10-12
+- Panturrilha em pé na máquina | máquina | iniciante | 3 x 12-15

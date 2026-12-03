@@ -1,0 +1,16 @@
+# Ombros
+- Desenvolvimento militar com barra | barra | avancado | 4 x 6-8
+- Desenvolvimento com impulso (push press) | barra | avancado | 4 x 5-6
+- Desenvolvimento unilateral em pé com halter | halter | avancado | 3 x 8 cada lado
+- Elevação lateral unilateral na polia com inclinação | polia | avancado | 3 x 10-12
+- Desenvolvimento unilateral no landmine | barra e landmine | avancado | 3 x 8-10 cada lado
+- Desenvolvimento com halteres | halteres | intermediario | 4 x 8-10
+- Elevação lateral na polia | polia | intermediario | 3 x 12
+- Face pull | polia | intermediario | 3 x 12-15
+- Desenvolvimento Arnold com halteres | halteres | intermediario | 3 x 10
+- Crucifixo inverso na polia | polia | intermediario | 3 x 12-15
+- Elevação lateral com halteres | halteres | iniciante | 3 x 12
+- Desenvolvimento na máquina | máquina | iniciante | 3 x 10-12
+- Elevação frontal com halteres | halteres | iniciante | 3 x 12
+- Crucifixo inverso na máquina | máquina | iniciante | 3 x 12
+- Elevação lateral na máquina | máquina | iniciante | 3 x 12
